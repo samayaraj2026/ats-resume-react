@@ -1,0 +1,27 @@
+.marquee-container {
+  overflow: hidden;
+  width: 100%;
+  white-space: nowrap;
+  padding: 20px 0;
+  margin-top: 120px;
+}
+
+.marquee-content {
+  display: inline-flex;
+  animation: scroll 5s linear infinite;
+}
+
+.marquee-img {
+  height: 80px;
+  margin: 0 40px;
+  object-fit: contain;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-container:hover .marquee-content {
+  animation-play-state: paused;
+}
